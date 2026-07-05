@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Feliz aniversário, amor!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/console.css">
+<link rel="stylesheet" href="css/games.css">
+</head>
+<body>
+
+<div class="welcome-modal" id="welcomeModal" role="dialog" aria-modal="true" aria-label="Mensagem de aniversário">
+  <div class="welcome-modal__box">
+    <div class="welcome-modal__step is-active" id="welcomeStepMessage">
+      <div class="welcome-modal__scroll" id="welcomeMessages"></div>
+      <button class="welcome-modal__close" id="welcomeNext">→</button>
+    </div>
+    <div class="welcome-modal__step" id="welcomeStepButtons">
+      <p class="welcome-modal__title">COMO JOGAR</p>
+      <ul class="welcome-modal__buttons" id="welcomeButtons"></ul>
+      <button class="welcome-modal__close" id="welcomeNext2">→</button>
+    </div>
+    <div class="welcome-modal__step" id="welcomeStepGames">
+      <p class="welcome-modal__title">OS JOGOS</p>
+      <ul class="welcome-modal__buttons" id="welcomeGames"></ul>
+      <button class="welcome-modal__close" id="welcomeClose">COMEÇAR</button>
+    </div>
+  </div>
+</div>
+
+<main class="phone-stage">
+  <section class="gameboy" aria-label="Console retrô com homenagem de aniversário">
+
+    <header class="gameboy__top">
+      <div class="power">
+        <span class="power__led" id="powerLed" aria-hidden="true"></span>
+        <span class="power__label">POWER</span>
+      </div>
+      <p class="brand">GAME<span>SHELL</span></p>
+    </header>
+
+    <div class="screen-bezel">
+      <div class="screen-labels">
+        <span id="screenLabelLeft"></span>
+        <span id="screenLabelRight"></span>
+      </div>
+
+      <section class="screen" id="screen" aria-live="polite">
+        
+      </section>
+    </div>
+
+    <div class="controls">
+      <div class="dpad" role="group" aria-label="Direcional">
+        <div class="dpad__center" aria-hidden="true"></div>
+        <button class="dpad__btn dpad__up" data-dir="up" aria-label="Cima"><img src="img/seta-cima.svg" alt=""></button>
+        <button class="dpad__btn dpad__down" data-dir="down" aria-label="Baixo"><img src="img/seta-baixo.svg" alt=""></button>
+        <button class="dpad__btn dpad__left" data-dir="left" aria-label="Anterior"><img src="img/seta-esq.svg" alt=""></button>
+        <button class="dpad__btn dpad__right" data-dir="right" aria-label="Próximo"><img src="img/seta-dir.svg" alt=""></button>
+      </div>
+
+      <div class="ab-buttons">
+        <button class="btn btn--b" data-action="b" aria-label="Voltar">B</button>
+        <button class="btn btn--a" data-action="a" aria-label="Confirmar">A</button>
+      </div>
+    </div>
+
+    <div class="meta-row">
+      <div class="select-start">
+        <button class="pill" data-action="select" aria-label="Selecionar / mudo">SELECT</button>
+        <button class="pill" data-action="start" aria-label="Iniciar">START</button>
+      </div>
+      <div class="speaker" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="credits">APROVEITE!</footer>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/pixel-art.js"></script>
+<script src="js/highscores.js"></script>
+<script src="js/games/snake.js"></script>
+<script src="js/games/space-invaders.js"></script>
+<script src="js/games/flappy.js"></script>
+<script src="js/games/puzzle15.js"></script>
+<script src="js/game-menu.js"></script>
+<script src="js/welcome-modal.js"></script>
+<script src="js/console.js"></script>
+</body>
+</html>
